@@ -25,7 +25,8 @@
       "output": "static",
       "favicon": "./assets/images/favicon.png"
     },
-    "plugins": [
+
+   "plugins": [
       "expo-router",
       [
         "expo-splash-screen",
@@ -38,6 +39,14 @@
             "backgroundColor": "#000000"
           }
         }
+      ],
+      [
+        "expo-camera",
+        { "cameraPermission": "Allow photobooth to access your camera." }
+      ],
+      [
+        "expo-image-picker",
+        { "photosPermission": "Allow photobooth to access your photos." }
       ]
     ],
     "experiments": {
